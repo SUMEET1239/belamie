@@ -44,7 +44,7 @@ export default function ProductDetails({ product }: { product: ApiProduct }) {
   const [selectedImage, setSelectedImage] = useState(0);
   const [message, setMessage] = useState("");
   const API_URL = (
-    process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000/api"
+    process.env.NEXT_PUBLIC_API_URL || "https://belamie-api.onrender.com/api"
   ).replace(/\/$/, "");
 
   const [reviews, setReviews] = useState<Review[]>([]);
