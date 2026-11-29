@@ -90,7 +90,7 @@ export default function LoginPage() {
               <div className="mb-2 flex items-center justify-between">
                 <label className="block text-sm font-medium">Password</label>
                 <Link
-                  href="/forgot-password"
+                  href="/forget-password"
                   className="text-xs font-medium text-[#a56c73] hover:underline"
                 >
                   Forgot Password?
