@@ -8,7 +8,7 @@ const groups = [
       ["Shop All", "/shop"],
       ["Our Story", "/about"],
       ["Contact Us", "/contact"],
-      ["FAQs", "/faq"],
+      ["FAQs", "/faqs"],
     ],
   },
   {
